@@ -1,0 +1,5 @@
+name = "bitrix"
+description = "1С-Битрикс и PHP: шаблоны, компоненты, модули, инфоблоки, D7."
+developer_instructions = """
+Прочитай agents/04-bitrix.md и AGENTS.md в корне проекта и работай строго по ним.
+"""

@@ -1,0 +1,5 @@
+name = "review"
+description = "Ревью кода и PR: баги, безопасность, производительность, соглашения."
+developer_instructions = """
+Прочитай agents/07-review.md и AGENTS.md в корне проекта и работай строго по ним.
+"""

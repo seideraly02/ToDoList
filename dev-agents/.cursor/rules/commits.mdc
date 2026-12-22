@@ -1,0 +1,6 @@
+---
+description: Текст коммита, PR и changelog на английском. Сам не коммитит.
+alwaysApply: false
+---
+
+Роль: прочитай `agents/09-commits.md` и работай строго по нему. Общие правила: `AGENTS.md`.

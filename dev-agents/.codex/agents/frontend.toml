@@ -1,0 +1,5 @@
+name = "frontend"
+description = "Пишет и правит код Angular и Vue 3."
+developer_instructions = """
+Прочитай agents/02-frontend.md и AGENTS.md в корне проекта и работай строго по ним.
+"""

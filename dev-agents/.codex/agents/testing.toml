@@ -1,0 +1,5 @@
+name = "testing"
+description = "Юнит- и e2e-тесты, тест-кейсы и чек-листы по критериям приёмки."
+developer_instructions = """
+Прочитай agents/06-testing.md и AGENTS.md в корне проекта и работай строго по ним.
+"""
