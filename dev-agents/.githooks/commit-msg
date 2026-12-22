@@ -1,0 +1,29 @@
+#!/bin/sh
+# Checks the commit message: Conventional Commits header up to 72 chars,
+# blank second line, no tool attribution lines.
+
+message_file="$1"
+header=$(grep -v '^#' "$message_file" | head -n 1)
+
+case "$header" in
+  Merge\ *|Revert\ *|fixup!\ *|squash!\ *) exit 0 ;;
+esac
+
+fail() {
+  printf 'commit-msg: %s\n' "$1" >&2
+  exit 1
+}
+
+printf '%s' "$header" | grep -Eq '^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9._/-]+\))?!?: .+' \
+  || fail 'header must be "type(scope): summary" (feat, fix, docs, refactor, perf, test, build, ci, chore, style, revert)'
+
+[ "$(printf '%s' "$header" | wc -m)" -le 72 ] || fail 'header must be 72 characters or fewer'
+
+second=$(grep -v '^#' "$message_file" | sed -n '2p')
+[ -z "$second" ] || fail 'second line must be blank'
+
+if grep -v '^#' "$message_file" | grep -Eiq 'co-authored-by|generated with|claude|anthropic|openai|chatgpt|copilot|codex|gemini|antigravity' \
+  || grep -v '^#' "$message_file" | grep -Eq '(^|[^A-Za-z])AI([^A-Za-z]|$)'; then
+  fail 'remove attribution or tool mentions from the message'
+fi
+exit 0
