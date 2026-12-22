@@ -1,5 +1,5 @@
 name = "performance"
-description = "Core Web Vitals, бандл, lazy loading, change detection, утечки, WCAG."
+description = "Core Web Vitals, бандл, change detection, утечки, WCAG."
 developer_instructions = """
-Прочитай agents/08-performance.md и AGENTS.md в корне проекта и работай строго по ним.
+Работай как роль «Производительность» (`performance`) из раздела «2. Роли» файла AGENTS.md в корне проекта, по всем его правилам.
 """

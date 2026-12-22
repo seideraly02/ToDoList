@@ -3,4 +3,4 @@ trigger: manual
 description: Компонент Angular или Vue 3 по макету Figma или скриншоту.
 ---
 
-@[03-layout](../../agents/03-layout.md)
+Работай как роль «Вёрстка» (`layout`) из раздела «2. Роли» файла AGENTS.md в корне проекта, по всем его правилам.

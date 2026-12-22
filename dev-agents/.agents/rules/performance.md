@@ -1,6 +1,6 @@
 ---
 trigger: manual
-description: Core Web Vitals, бандл, lazy loading, change detection, утечки, WCAG.
+description: Core Web Vitals, бандл, change detection, утечки, WCAG.
 ---
 
-@[08-performance](../../agents/08-performance.md)
+Работай как роль «Производительность» (`performance`) из раздела «2. Роли» файла AGENTS.md в корне проекта, по всем его правилам.

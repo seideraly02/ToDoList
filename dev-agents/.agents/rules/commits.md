@@ -3,4 +3,4 @@ trigger: manual
 description: Текст коммита, PR и changelog на английском. Сам не коммитит.
 ---
 
-@[09-commits](../../agents/09-commits.md)
+Работай как роль «Коммиты» (`commits`) из раздела «2. Роли» файла AGENTS.md в корне проекта, по всем его правилам.

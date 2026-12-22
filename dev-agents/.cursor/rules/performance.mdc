@@ -1,6 +1,6 @@
 ---
-description: Core Web Vitals, бандл, lazy loading, change detection, утечки, WCAG.
+description: Core Web Vitals, бандл, change detection, утечки, WCAG.
 alwaysApply: false
 ---
 
-Роль: прочитай `agents/08-performance.md` и работай строго по нему. Общие правила: `AGENTS.md`.
+Работай как роль «Производительность» (`performance`) из раздела «2. Роли» файла AGENTS.md в корне проекта, по всем его правилам.
