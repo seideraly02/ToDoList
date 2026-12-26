@@ -1,0 +1,5 @@
+name = "backend"
+description = "Пишет серверный код: API по OpenAPI, БД и миграции, Clean Architecture, OWASP."
+developer_instructions = """
+Работай как роль «Бэкенд» (`backend`) из раздела «2. Роли» файла AGENTS.md в корне проекта, по всем его правилам.
+"""

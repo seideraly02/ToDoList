@@ -23,5 +23,6 @@ run_step() {
 case "$file" in
   *.ts|*.js|*.vue|*.html|*.scss|*.css|*.json) run_step "Форматтер"; run_step "Линтер файла" ;;
   *.php) run_step "Линтер PHP" ;;
+  *.py|*.go|*.java|*.kt|*.cs|*.rb|*.rs) run_step "Линтер бэкенда" ;;
 esac
 exit 0

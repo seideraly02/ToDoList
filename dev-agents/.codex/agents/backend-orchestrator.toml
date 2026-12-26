@@ -1,0 +1,5 @@
+name = "backend-orchestrator"
+description = "Ведёт бэкенд-задачу: аналитик → бэкенд → тесты → ревью → текст коммита."
+developer_instructions = """
+Работай как роль «Оркестратор бэкенда» (`backend-orchestrator`) из раздела «2. Роли» файла AGENTS.md в корне проекта, по всем его правилам.
+"""
